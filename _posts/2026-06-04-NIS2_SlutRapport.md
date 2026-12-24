@@ -1,3 +1,13 @@
+---
+title: 'NIS2: slutrapport'
+lang: sv
+section: incident-response
+summary: Final report for the same lab incident.
+series: northern-digital
+part: 4
+listed: false
+---
+
 **B3. Slutrapport (Inlämnad inom en månad – 16 juni 2026\)**
 
 **Slutgiltigt utredningsresultat**
@@ -26,5 +36,4 @@ För att minimera risken för återupprepning har följande åtgärder verkstäl
     
 * Etablering av Incident Response-plan: En formell policy för incidenthantering samt tekniska playbooks har upprättats för att standardisera framtida detektions- och inneslutningsförlopp.
 
-
-Härmed anses ärendet avslutat från Northern Digital AB:s sida.  
+Härmed anses ärendet avslutat från Northern Digital AB:s sida.

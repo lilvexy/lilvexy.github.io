@@ -1,0 +1,19 @@
+---
+layout: default
+title: CTF writeups
+description: CTF writeups in forensics, pwn, web and crypto.
+permalink: /writeups/
+---
+{% assign writeups = site.posts | where: "section", "writeups" %}
+{% assign kinds = writeups | map: "discipline" | uniq | sort %}
+<section class="page">
+  <h1>CTF writeups</h1>
+  <p class="lede">The writeups contain flags and full solutions.</p>
+  <div class="filter" role="group" aria-label="Filter by category" hidden>
+    <button type="button" data-kind="" aria-pressed="true">All</button>
+    {% for k in kinds %}<button type="button" data-kind="{{ k }}" aria-pressed="false">{{ k }}</button>
+    {% endfor %}
+  </div>
+  {% include casebook.html posts=writeups %}
+</section>
+<script src="{{ '/assets/js/filter.js' | relative_url }}" defer></script>

@@ -1,0 +1,10 @@
+<ul class="casebook">
+{% for post in include.posts limit: include.limit %}
+  <li data-kind="{{ post.discipline }}">
+    <a href="{{ post.url | relative_url }}">
+      <span class="name"><b lang="{{ post.lang }}">{{ post.title }}</b> <span>{{ post.summary }}</span></span>
+      <span class="case"><span>{{ post.discipline }}</span> <span>{{ post.event }}</span>{% if post.lang == 'sv' %} <span>In Swedish</span>{% endif %}</span>
+    </a>
+  </li>
+{% endfor %}
+</ul>

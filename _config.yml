@@ -1,25 +1,27 @@
-title: "Blog | Vexy 1"
-description: "I will share my learning experiances and projects here" # This will show up in places like twitter, linkedin, etc, if you share your sites url as a post.
+title: Vexy
+description: CTF writeups, labs and security notes.
+author: Vexy
 email: "gamingvexy@gmail.com"
-github_username: "lilvexy"
-baseurl: "" # lämna tom om du hostar direkt på github.io
-url: "https://lilvexy.github.io" # din GitHub Pages-url
-theme: minima
-
-# Tagg-konfiguration
-collections:
-  posts:
-    output: true
-
-defaults:
-  -
-    scope:
-      path: ""
-      type: "posts"
-    values:
-      layout: "post"
-      author: "Vexy"
+github_username: lilvexy
+tryhackme_username: lilvexy
+url: "https://lilvexy.github.io"
+baseurl: ""
+lang: en
 
 markdown: kramdown
 kramdown:
   input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: "posts" }
+    values:
+      layout: post
+      author: Vexy
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

@@ -1,0 +1,8 @@
+- id: writeups
+  name: CTF writeups
+- id: incident-response
+  name: Incident response
+- id: web-security
+  name: Web security
+- id: infrastructure
+  name: Networks and Windows

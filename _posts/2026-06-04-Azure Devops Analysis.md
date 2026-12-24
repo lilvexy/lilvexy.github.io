@@ -1,4 +1,9 @@
-# **Northstar Care**
+---
+title: Säkerhetsgranskning i Azure DevOps
+lang: sv
+section: web-security
+summary: Security review of a web app and its pipeline in Azure DevOps.
+---
 
 ## Bakgrund
 
@@ -23,17 +28,6 @@ Arbetet omfattar:
 Rapporten beskriver den tekniska lösningen, de Azure-tjänster som används, identifierade säkerhetsbrister samt de åtgärder som genomförts under arbetet. Den innehåller även en diskussion kring kvarstående risker och de begränsningar som funnits, bland annat relaterade till behörigheter i Azure-miljön.
 
 Syftet med arbetet är att analysera hur en molnbaserad applikation kan säkras genom förbättrad konfiguration, säkrare hantering av hemligheter, förstärkt autentisering och ett mer kontrollerat deploymentsflöde.
-
-
-
-
-
-
-
-
-
-# **Rapport**
-
 
 ## Kort beskrivning av lösningen
 
@@ -62,8 +56,6 @@ CI/CD-pipelinen i Azure DevOps är uppbyggd för att automatisera hela flödet f
 Först installeras dependencies och applikationen byggs. Därefter körs kontroller som inkluderar validering av konfiguration samt säkerhetsgranskning av beroenden. Under arbetet identifierades tidigare brister såsom osäkra npm-paket och avsaknad av säkerhetskontroller, vilket ledde till att förbättringar infördes i form av uppdaterade paket samt införande av säkerhetsrelaterade bibliotek som express-rate-limit och helmet.
 
 Om alla steg lyckas paketeras applikationen och deployas automatiskt till App Service i Microsoft Azure, vilket gör att nya versioner snabbt och konsekvent kan tas i drift utan manuell hantering.
-
-## 
 
 ## Secrets och konfiguration
 
@@ -102,4 +94,3 @@ En av de största utmaningarna i arbetet var att förstå hur säkerhetsbrister 
 Det mest lärorika var att arbeta praktiskt och audita källkoden med verkliga säkerhetsproblem och se hur små misstag, som hårdkodade hemligheter, kan få allvarliga konsekvenser. Arbetet visade också tydligt hur viktigt det är med rätt behörigheter i molnmiljöer, då avsaknaden av tillgång till verktyg som Microsoft Defender for Cloud begränsade möjligheten att arbeta med inbyggda säkerhetsfunktioner.
 
 Om lösningen skulle byggas om från början hade säkerhet integrerats tidigare i utvecklingsprocessen enligt principen “secure by design”. Det hade även varit fördelaktigt att implementera striktare rollbaserad åtkomstkontroll från start samt att inkludera säkerhetskontroller direkt i CI/CD-pipelinen. Slutligen hade en mer genomtänkt hantering av användarautentisering och lösenordsflöden kunnat minska behovet av senare åtgärder.
-

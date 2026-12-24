@@ -1,0 +1,9 @@
+<ul class="posts">
+{% for post in include.posts %}
+  <li data-section="{{ post.section }}">
+    <a href="{{ post.url | relative_url }}" lang="{{ post.lang }}">{{ post.title }}</a>
+    <p>{{ post.summary }}</p>
+    <p class="meta"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%-d %B %Y" }}</time>{% if post.event %} <span>{{ post.event }}</span>{% endif %}{% if post.lang == 'sv' %} <span>In Swedish</span>{% endif %}</p>
+  </li>
+{% endfor %}
+</ul>
