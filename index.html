@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{% assign writeups = site.posts | where: "section", "writeups" %}
+<section class="hero">
+  <h1>Hi, I'm Vexy</h1>
+  <p>I work with IT security in Sweden and play CTFs with Dunderpatrullen. Here I post writeups, labs and notes from things I'm learning.</p>
+</section>
+
+<section class="block">
+  <h2>Latest writeups</h2>
+  {% include casebook.html posts=writeups limit=6 %}
+  <p><a class="more" href="{{ '/writeups/' | relative_url }}">All writeups</a></p>
+</section>
+
+{% for s in site.data.sections %}{% unless s.id == "writeups" %}
+<section class="block split" id="{{ s.id }}">
+  <h2>{{ s.name }}</h2>
+  {% assign list = site.posts | where: "section", s.id %}
+  {% assign list = list | where_exp: "p", "p.listed != false" %}
+  {% include postlist.html posts=list %}
+</section>
+{% endunless %}{% endfor %}

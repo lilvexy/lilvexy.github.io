@@ -1,3 +1,13 @@
+---
+title: 'NIS2: incidentanmälan (72 h)'
+lang: sv
+section: incident-response
+summary: Incident notification for the same lab incident.
+series: northern-digital
+part: 3
+listed: false
+---
+
 **B2. Incidentanmälan (Inlämnad inom 72 timmar – 19 maj 2026\)**
 
 **Uppdaterad händelsebeskrivning**
@@ -26,5 +36,4 @@ Samordning med parallell lagstiftning (GDPR)
 
 Incidenten har utretts i samråd med organisationens dataskyddsfunktion och dataskyddsombud (DPO). Då det har konstaterats att hotaktören har kommit åt och sammanställt användarprofiler samt systemets interna användarnamn tillhörande cirka tio anställda, har händelsen klassificerats som en personuppgiftsincident enligt dataskyddsförordningen (GDPR).
 
-En parallell anmälan enligt artikel 33 GDPR upprättas och skickas till Integritetsskyddsmyndigheten (IMY). 
-
+En parallell anmälan enligt artikel 33 GDPR upprättas och skickas till Integritetsskyddsmyndigheten (IMY).

@@ -1,3 +1,13 @@
+---
+title: 'NIS2: tidig varning (24 h)'
+lang: sv
+section: incident-response
+summary: Early warning for the simulated incident in the Wazuh lab.
+series: northern-digital
+part: 2
+listed: false
+---
+
 **Tidig varning (Inlämnad inom 24 timmar – 17 maj 2026\)**
 
 **Mottagare**
@@ -17,11 +27,8 @@ Northern Digital AB identifierade den 16 maj 2026 en säkerhetsincident riktad m
 
 **Gränsöverskridande konsekvenser**
 
-Det finns i nuvarande skede inga indikationer på att incidenten har gränsöverskridande konsekvenser 
+Det finns i nuvarande skede inga indikationer på att incidenten har gränsöverskridande konsekvenser
 
 **Initiala åtgärder**
 
 Organisationens incidenthanteringsorganisation har aktiverats och akuta inneslutningsåtgärder har verkställts. Angriparens externa åtkomst har spärrats, den utnyttjade säkerhetsbristen i nätverket har stängts och det komprometterade kontot har isolerats för att helt stoppa vidare spridning. Fullständig forensisk utredning pågår för att fastställa incidentens totala omfattning.
-
----
-
